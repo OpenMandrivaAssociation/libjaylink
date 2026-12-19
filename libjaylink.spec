@@ -4,10 +4,10 @@
 
 Name: libjaylink
 Version: 0.4.0
-Release: 1
+Release: 2
 Source0: https://gitlab.zapb.de/libjaylink/libjaylink/-/archive/%{version}/libjaylink-%{version}.tar.bz2
 Summary: Library for accessing SEGGER J-Link and compatible devices
-URL: https://githlab.zapb.de/libjaylink
+URL: https://gitlab.zapb.de/libjaylink/libjaylink
 License: GPL-2.0+
 Group: System/Libraries
 BuildRequires: autoconf
